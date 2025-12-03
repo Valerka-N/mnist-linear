@@ -1,0 +1,59 @@
+:root {
+  --bg: #fafafa;
+  --panel: #fff;
+  --muted: #666;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 18px;
+  background: var(--bg);
+  color: #222;
+}
+
+h1 { margin-bottom: 12px; }
+
+.container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.left {
+  width: 420px;
+}
+
+#draw {
+  background: black;
+  border: 4px solid #333;
+  display:block;
+  touch-action: none;
+  cursor: crosshair;
+  border-radius: 6px;
+}
+
+.controls {
+  margin-top: 8px;
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.controls button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #888;
+  background: linear-gradient(#fff,#eee);
+  cursor: pointer;
+}
+
+.params { margin-top: 8px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.params label { font-size: 14px; color: var(--muted); }
+
+#status { margin-top: 10px; color: #333; font-weight: 600; }
+.note { margin-top: 8px; color: var(--muted); font-size: 13px; }
+
+.right { width: 200px; }
+#thumb { border: 1px solid #666; image-rendering: pixelated; background: white; display:block; margin-bottom: 8px; }
+#result { font-size: 48px; font-weight: bold; margin-bottom: 6px; }
+#probabilities { font-family: monospace; background: var(--panel); padding: 8px; border-radius: 6px; border:1px solid #ddd; white-space: pre; max-height: 300px; overflow:auto; }

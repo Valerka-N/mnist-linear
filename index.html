@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>MNIST — Лінійна модель (softmax) — без Node.js</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Розпізнавання рукописних цифр — ЛІНІЙНА модель</h1>
+
+  <div class="container">
+    <div class="left">
+      <canvas id="draw" width="280" height="280"></canvas>
+      <div class="controls">
+        <button id="clearBtn">Очистити</button>
+        <button id="trainBtn">Навчити</button>
+        <button id="predictBtn">Розпізнати</button>
+        <button id="saveBtn">Зберегти ваги</button>
+        <button id="loadBtn">Завантажити ваги</button>
+      </div>
+
+      <div class="params">
+        <label>Епохи: <input id="epochs" type="number" value="12" min="1" /></label>
+        <label>Розмір батчу: <input id="batchSize" type="number" value="64" min="1" /></label>
+        <label>Крок lr: <input id="lr" type="number" step="0.01" value="0.1" /></label>
+      </div>
+
+      <div id="status">Статус: готово</div>
+      <div id="note" class="note">
+        Порада: покладіть файли <code>mnist_train.csv</code> і <code>mnist_test.csv</code> в ту ж папку та перезапустіть сторінку для реального навчання.
+      </div>
+    </div>
+
+    <div class="right">
+      <canvas id="thumb" width="28" height="28"></canvas>
+      <div id="result">—</div>
+      <pre id="probabilities"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
